@@ -2,216 +2,247 @@
 <!DOCTYPE html>
 <html lang="hi">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#101010">
-  <meta name="description" content="DREXOVA - Apps, Digital Products and Technology Projects.">
-  <title>DREXOVA | Official Website</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101010">
+<meta name="description" content="DREXOVA - Innovation, Technology and Digital Projects">
+<title>DREXOVA | Official Website</title>
 
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
 
-    body {
-      font-family: Arial, sans-serif;
-      background: #101010;
-      color: #fff;
-    }
+body{
+  font-family:Arial,sans-serif;
+  background:#101010;
+  color:#fff;
+}
 
-    header {
-      padding: 22px 16px;
-      text-align: center;
-      border-bottom: 1px solid #292929;
-    }
+header{
+  text-align:center;
+  padding:25px 12px;
+  border-bottom:1px solid #292929;
+}
 
-    .logo {
-      font-size: 30px;
-      font-weight: 900;
-      letter-spacing: 3px;
-      color: #ff7a18;
-    }
+.logo{
+  font-size:32px;
+  font-weight:900;
+  letter-spacing:4px;
+  color:#ff7a18;
+}
 
-    .tagline {
-      color: #aaa;
-      font-size: 13px;
-      margin-top: 7px;
-    }
+.tagline{
+  font-size:11px;
+  color:#aaa;
+  letter-spacing:2px;
+  margin-top:8px;
+}
 
-    .hero {
-      text-align: center;
-      padding: 65px 20px 45px;
-      background: radial-gradient(circle at top, #39200e, #101010 70%);
-    }
+.hero{
+  text-align:center;
+  padding:65px 18px 50px;
+  background:radial-gradient(circle at top,#46240e,#101010 72%);
+}
 
-    .hero h1 {
-      font-size: 34px;
-      margin-bottom: 14px;
-    }
+.hero h1{
+  font-size:34px;
+  margin-bottom:15px;
+}
 
-    .hero h1 span {
-      color: #ff7a18;
-    }
+.hero h1 span{color:#ff7a18}
 
-    .hero p {
-      color: #bbb;
-      line-height: 1.7;
-      max-width: 500px;
-      margin: auto;
-      font-size: 15px;
-    }
+.hero p{
+  color:#bbb;
+  font-size:14px;
+  line-height:1.8;
+  max-width:480px;
+  margin:auto;
+}
 
-    .section {
-      max-width: 950px;
-      margin: auto;
-      padding: 35px 16px;
-    }
+.section{
+  max-width:1000px;
+  margin:auto;
+  padding:35px 16px;
+}
 
-    .section-title {
-      font-size: 22px;
-      margin-bottom: 22px;
-      border-left: 4px solid #ff7a18;
-      padding-left: 12px;
-    }
+.section-title{
+  font-size:22px;
+  border-left:4px solid #ff7a18;
+  padding-left:12px;
+  margin-bottom:23px;
+}
 
-    .projects {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
-      gap: 14px;
-    }
+.projects{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:14px;
+}
 
-    .project {
-      display: block;
-      text-decoration: none;
-      color: white;
-      background: #1b1b1b;
-      border: 1px solid #303030;
-      border-radius: 14px;
-      padding: 22px 14px;
-      transition: .2s;
-    }
+.project{
+  background:#1b1b1b;
+  border:1px solid #333;
+  border-radius:15px;
+  padding:20px 12px;
+  text-align:center;
+  min-height:165px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  transition:.2s;
+}
 
-    .project:hover {
-      border-color: #ff7a18;
-      transform: translateY(-3px);
-    }
+.project:hover{
+  border-color:#ff7a18;
+  transform:translateY(-3px);
+}
 
-    .project .symbol {
-      font-size: 30px;
-      margin-bottom: 13px;
-    }
+.symbol{
+  font-size:32px;
+  margin-bottom:12px;
+}
 
-    .project h3 {
-      font-size: 16px;
-      margin-bottom: 8px;
-    }
+.project h3{
+  font-size:15px;
+  margin-bottom:12px;
+}
 
-    .project p {
-      font-size: 12px;
-      color: #aaa;
-      line-height: 1.5;
-    }
+.status{
+  display:inline-block;
+  color:#ff9a3c;
+  background:#38200e;
+  border:1px solid #754016;
+  border-radius:30px;
+  padding:6px 12px;
+  font-size:10px;
+  font-weight:bold;
+  letter-spacing:1px;
+}
 
-    .about {
-      background: #1a1a1a;
-      border-radius: 14px;
-      padding: 24px;
-      line-height: 1.8;
-      color: #bbb;
-      font-size: 14px;
-    }
+.about{
+  background:#1b1b1b;
+  border:1px solid #303030;
+  border-radius:15px;
+  padding:22px;
+  color:#bbb;
+  font-size:14px;
+  line-height:1.9;
+}
 
-    footer {
-      text-align: center;
-      padding: 25px 15px;
-      border-top: 1px solid #292929;
-      color: #888;
-      font-size: 12px;
-      line-height: 1.8;
-    }
+footer{
+  border-top:1px solid #292929;
+  padding:28px 12px;
+  text-align:center;
+  color:#888;
+  font-size:12px;
+  line-height:2;
+}
 
-    footer strong {
-      color: #ff7a18;
-    }
-  </style>
+footer strong{color:#ff7a18}
+
+@media(min-width:650px){
+  .projects{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+</style>
 </head>
 
 <body>
 
-  <header>
-    <div class="logo">DREXOVA</div>
-    <div class="tagline">INNOVATION • TECHNOLOGY • DIGITAL WORLD</div>
-  </header>
+<header>
+  <div class="logo">DREXOVA</div>
+  <div class="tagline">INNOVATION • TECHNOLOGY • DIGITAL WORLD</div>
+</header>
 
-  <section class="hero">
-    <h1>Welcome to <span>DREXOVA</span></h1>
-    <p>
-      एक नई डिजिटल दुनिया की शुरुआत।
-      हमारे Apps, Tools और Technology Projects
-      एक ही जगह पर खोजें।
-    </p>
-  </section>
+<section class="hero">
+  <h1>Welcome to <span>DREXOVA</span></h1>
+  <p>
+    A New Digital World Begins Here.
+    हमारे नए Apps, Smart Tools और Technology
+    Projects जल्द ही आपके लिए उपलब्ध होंगे।
+  </p>
+</section>
 
-  <main>
-    <section class="section">
-      <h2 class="section-title">Our Projects</h2>
+<main>
 
-      <div class="projects">
+<section class="section">
+  <h2 class="section-title">Our Projects</h2>
 
-        <a class="project"
-           href="https://vklohamror.github.io/Kiryana-Mitra-/">
-          <div class="symbol">🛒</div>
-          <h3>Kiryana Mitra</h3>
-          <p>Smart Kiryana Management</p>
-        </a>
+  <div class="projects">
 
-        <a class="project"
-           href="https://vklohamror.github.io/stargali/">
-          <div class="symbol">⭐</div>
-          <h3>Star Gali</h3>
-          <p>Explore Star Gali</p>
-        </a>
+    <div class="project">
+      <div class="symbol">🎓</div>
+      <h3>AI Smart Study</h3>
+      <span class="status">COMING SOON</span>
+    </div>
 
-        <a class="project"
-           href="https://vklohamror.github.io/apk-maker/">
-          <div class="symbol">📱</div>
-          <h3>APK Maker</h3>
-          <p>Create Your Android App</p>
-        </a>
+    <div class="project">
+      <div class="symbol">🌾</div>
+      <h3>Kisan AI Doctor</h3>
+      <span class="status">COMING SOON</span>
+    </div>
 
-        <a class="project"
-           href="https://vklohamror.github.io/Smart-Emi-Calculator/">
-          <div class="symbol">💰</div>
-          <h3>Smart EMI</h3>
-          <p>Smart Money Calculator</p>
-        </a>
+    <div class="project">
+      <div class="symbol">📱</div>
+      <h3>APK Maker</h3>
+      <span class="status">COMING SOON</span>
+    </div>
 
-      </div>
-    </section>
+    <div class="project">
+      <div class="symbol">💬</div>
+      <h3>Chat With Me</h3>
+      <span class="status">COMING SOON</span>
+    </div>
 
-    <section class="section">
-      <h2 class="section-title">About DREXOVA</h2>
-      <div class="about">
-        DREXOVA एक डिजिटल टेक्नोलॉजी ब्रांड है।
-        हमारा उद्देश्य उपयोगी मोबाइल Apps,
-        स्मार्ट टूल्स और डिजिटल सेवाएँ विकसित करना है।
-        हम लगातार नए प्रोजेक्ट्स पर काम कर रहे हैं।
-      </div>
-    </section>
-  </main>
+    <div class="project">
+      <div class="symbol">💰</div>
+      <h3>Smart EMI Calculator</h3>
+      <span class="status">COMING SOON</span>
+    </div>
 
-  <footer>
-    <strong>DREXOVA</strong><br>
-    Building a Smarter Digital Future<br>
-    © <span id="year"></span> DREXOVA. All Rights Reserved.
-  </footer>
+    <div class="project">
+      <div class="symbol">👁️</div>
+      <h3>OcuDerma AI</h3>
+      <span class="status">COMING SOON</span>
+    </div>
 
-  <script>
-    document.getElementById("year").textContent =
-      new Date().getFullYear();
-  </script>
+    <div class="project">
+      <div class="symbol">⭐</div>
+      <h3>Star Gali</h3>
+      <span class="status">COMING SOON</span>
+    </div>
+
+    <div class="project">
+      <div class="symbol">🛒</div>
+      <h3>Kiryana Mitra</h3>
+      <span class="status">COMING SOON</span>
+    </div>
+
+  </div>
+</section>
+
+<section class="section">
+  <h2 class="section-title">About DREXOVA</h2>
+
+  <div class="about">
+    DREXOVA एक डिजिटल टेक्नोलॉजी ब्रांड है।
+    हमारा उद्देश्य उपयोगी मोबाइल Apps,
+    स्मार्ट टूल्स और आधुनिक डिजिटल सेवाएँ विकसित करना है।
+    हमारे सभी प्रोजेक्ट्स पर लगातार काम किया जा रहा है।
+    जल्द ही नए डिजिटल अनुभव आपके सामने होंगे।
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <strong>DREXOVA</strong><br>
+  Building a Smarter Digital Future<br>
+  © <span id="year"></span> DREXOVA. All Rights Reserved.
+</footer>
+
+<script>
+document.getElementById("year").textContent =
+new Date().getFullYear();
+</script>
 
 </body>
 </html>
