@@ -1,0 +1,217 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101010">
+  <meta name="description" content="DREXOVA - Apps, Digital Products and Technology Projects.">
+  <title>DREXOVA | Official Website</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #101010;
+      color: #fff;
+    }
+
+    header {
+      padding: 22px 16px;
+      text-align: center;
+      border-bottom: 1px solid #292929;
+    }
+
+    .logo {
+      font-size: 30px;
+      font-weight: 900;
+      letter-spacing: 3px;
+      color: #ff7a18;
+    }
+
+    .tagline {
+      color: #aaa;
+      font-size: 13px;
+      margin-top: 7px;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 65px 20px 45px;
+      background: radial-gradient(circle at top, #39200e, #101010 70%);
+    }
+
+    .hero h1 {
+      font-size: 34px;
+      margin-bottom: 14px;
+    }
+
+    .hero h1 span {
+      color: #ff7a18;
+    }
+
+    .hero p {
+      color: #bbb;
+      line-height: 1.7;
+      max-width: 500px;
+      margin: auto;
+      font-size: 15px;
+    }
+
+    .section {
+      max-width: 950px;
+      margin: auto;
+      padding: 35px 16px;
+    }
+
+    .section-title {
+      font-size: 22px;
+      margin-bottom: 22px;
+      border-left: 4px solid #ff7a18;
+      padding-left: 12px;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+      gap: 14px;
+    }
+
+    .project {
+      display: block;
+      text-decoration: none;
+      color: white;
+      background: #1b1b1b;
+      border: 1px solid #303030;
+      border-radius: 14px;
+      padding: 22px 14px;
+      transition: .2s;
+    }
+
+    .project:hover {
+      border-color: #ff7a18;
+      transform: translateY(-3px);
+    }
+
+    .project .symbol {
+      font-size: 30px;
+      margin-bottom: 13px;
+    }
+
+    .project h3 {
+      font-size: 16px;
+      margin-bottom: 8px;
+    }
+
+    .project p {
+      font-size: 12px;
+      color: #aaa;
+      line-height: 1.5;
+    }
+
+    .about {
+      background: #1a1a1a;
+      border-radius: 14px;
+      padding: 24px;
+      line-height: 1.8;
+      color: #bbb;
+      font-size: 14px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px 15px;
+      border-top: 1px solid #292929;
+      color: #888;
+      font-size: 12px;
+      line-height: 1.8;
+    }
+
+    footer strong {
+      color: #ff7a18;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">DREXOVA</div>
+    <div class="tagline">INNOVATION • TECHNOLOGY • DIGITAL WORLD</div>
+  </header>
+
+  <section class="hero">
+    <h1>Welcome to <span>DREXOVA</span></h1>
+    <p>
+      एक नई डिजिटल दुनिया की शुरुआत।
+      हमारे Apps, Tools और Technology Projects
+      एक ही जगह पर खोजें।
+    </p>
+  </section>
+
+  <main>
+    <section class="section">
+      <h2 class="section-title">Our Projects</h2>
+
+      <div class="projects">
+
+        <a class="project"
+           href="https://vklohamror.github.io/Kiryana-Mitra-/">
+          <div class="symbol">🛒</div>
+          <h3>Kiryana Mitra</h3>
+          <p>Smart Kiryana Management</p>
+        </a>
+
+        <a class="project"
+           href="https://vklohamror.github.io/stargali/">
+          <div class="symbol">⭐</div>
+          <h3>Star Gali</h3>
+          <p>Explore Star Gali</p>
+        </a>
+
+        <a class="project"
+           href="https://vklohamror.github.io/apk-maker/">
+          <div class="symbol">📱</div>
+          <h3>APK Maker</h3>
+          <p>Create Your Android App</p>
+        </a>
+
+        <a class="project"
+           href="https://vklohamror.github.io/Smart-Emi-Calculator/">
+          <div class="symbol">💰</div>
+          <h3>Smart EMI</h3>
+          <p>Smart Money Calculator</p>
+        </a>
+
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">About DREXOVA</h2>
+      <div class="about">
+        DREXOVA एक डिजिटल टेक्नोलॉजी ब्रांड है।
+        हमारा उद्देश्य उपयोगी मोबाइल Apps,
+        स्मार्ट टूल्स और डिजिटल सेवाएँ विकसित करना है।
+        हम लगातार नए प्रोजेक्ट्स पर काम कर रहे हैं।
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <strong>DREXOVA</strong><br>
+    Building a Smarter Digital Future<br>
+    © <span id="year"></span> DREXOVA. All Rights Reserved.
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+  </script>
+
+</body>
+</html>
