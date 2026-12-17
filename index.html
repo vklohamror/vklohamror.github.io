@@ -1,248 +1,165 @@
-
 <!DOCTYPE html>
 <html lang="hi">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#101010">
-<meta name="description" content="DREXOVA - Innovation, Technology and Digital Projects">
-<title>DREXOVA | Official Website</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DREXOVA - Innovation • Technology • Digital World</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Arial, sans-serif; }
+        body { background-color: #0b0b0c; color: #ffffff; line-height: 1.6; }
 
-<style>
-*{margin:0;padding:0;box-sizing:border-box}
+        /* Header */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 5%;
+            background: rgba(17, 17, 19, 0.95);
+            border-bottom: 1px solid #2a2a2e;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            backdrop-filter: blur(8px);
+        }
+        .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+        .brand img { height: 42px; width: auto; object-fit: contain; }
+        .brand-text h1 { font-size: 22px; color: #ff6b00; letter-spacing: 1px; line-height: 1.1; }
+        .brand-text p { font-size: 9px; color: #aaaaaa; letter-spacing: 1.5px; margin-top: 2px; }
 
-body{
-  font-family:Arial,sans-serif;
-  background:#101010;
-  color:#fff;
-}
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding: 65px 20px;
+            background: radial-gradient(circle at top, #361c09 0%, #0b0b0c 70%);
+            border-bottom: 1px solid #1f1a16;
+        }
+        .hero h2 { font-size: 36px; margin-bottom: 15px; font-weight: 700; }
+        .hero h2 span { color: #ff6b00; }
+        .hero p { color: #cccccc; max-width: 620px; margin: 0 auto; font-size: 16px; }
 
-header{
-  text-align:center;
-  padding:25px 12px;
-  border-bottom:1px solid #292929;
-}
+        /* Section Title */
+        .section-title {
+            padding: 30px 5% 10px;
+            font-size: 22px;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .section-title::before {
+            content: "";
+            display: inline-block;
+            width: 4px;
+            height: 22px;
+            background: #ff6b00;
+            border-radius: 2px;
+        }
 
-.logo{
-  font-size:32px;
-  font-weight:900;
-  letter-spacing:4px;
-  color:#ff7a18;
-}
+        /* Projects Grid */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 18px;
+            padding: 15px 5% 25px;
+        }
+        .card {
+            background: #141416;
+            border: 1px solid #2e2015;
+            border-radius: 14px;
+            padding: 24px 18px;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+        .card:hover {
+            border-color: #ff6b00;
+            box-shadow: 0 0 18px rgba(255, 107, 0, 0.18);
+            transform: translateY(-4px);
+        }
+        .card h3 { font-size: 17px; margin-bottom: 12px; color: #f5f5f5; }
+        .badge {
+            display: inline-block;
+            padding: 5px 14px;
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            color: #ff9442;
+            background: rgba(255, 107, 0, 0.12);
+            border: 1px solid rgba(255, 107, 0, 0.4);
+            border-radius: 20px;
+        }
 
-.tagline{
-  font-size:11px;
-  color:#aaa;
-  letter-spacing:2px;
-  margin-top:8px;
-}
+        /* About Section */
+        .about-card {
+            margin: 15px 5% 45px;
+            padding: 25px;
+            background: #141416;
+            border: 1px solid #2a2a2e;
+            border-left: 4px solid #ff6b00;
+            border-radius: 12px;
+            color: #dddddd;
+            font-size: 15px;
+        }
 
-.hero{
-  text-align:center;
-  padding:65px 18px 50px;
-  background:radial-gradient(circle at top,#46240e,#101010 72%);
-}
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 28px 20px;
+            background: #111113;
+            border-top: 1px solid #2a2a2e;
+            font-size: 13px;
+            color: #888888;
+        }
+        footer strong { color: #ff6b00; font-size: 15px; letter-spacing: 1px; }
+        footer p { margin-top: 4px; }
 
-.hero h1{
-  font-size:34px;
-  margin-bottom:15px;
-}
-
-.hero h1 span{color:#ff7a18}
-
-.hero p{
-  color:#bbb;
-  font-size:14px;
-  line-height:1.8;
-  max-width:480px;
-  margin:auto;
-}
-
-.section{
-  max-width:1000px;
-  margin:auto;
-  padding:35px 16px;
-}
-
-.section-title{
-  font-size:22px;
-  border-left:4px solid #ff7a18;
-  padding-left:12px;
-  margin-bottom:23px;
-}
-
-.projects{
-  display:grid;
-  grid-template-columns:repeat(2,minmax(0,1fr));
-  gap:14px;
-}
-
-.project{
-  background:#1b1b1b;
-  border:1px solid #333;
-  border-radius:15px;
-  padding:20px 12px;
-  text-align:center;
-  min-height:165px;
-  display:flex;
-  flex-direction:column;
-  align-items:center;
-  justify-content:center;
-  transition:.2s;
-}
-
-.project:hover{
-  border-color:#ff7a18;
-  transform:translateY(-3px);
-}
-
-.symbol{
-  font-size:32px;
-  margin-bottom:12px;
-}
-
-.project h3{
-  font-size:15px;
-  margin-bottom:12px;
-}
-
-.status{
-  display:inline-block;
-  color:#ff9a3c;
-  background:#38200e;
-  border:1px solid #754016;
-  border-radius:30px;
-  padding:6px 12px;
-  font-size:10px;
-  font-weight:bold;
-  letter-spacing:1px;
-}
-
-.about{
-  background:#1b1b1b;
-  border:1px solid #303030;
-  border-radius:15px;
-  padding:22px;
-  color:#bbb;
-  font-size:14px;
-  line-height:1.9;
-}
-
-footer{
-  border-top:1px solid #292929;
-  padding:28px 12px;
-  text-align:center;
-  color:#888;
-  font-size:12px;
-  line-height:2;
-}
-
-footer strong{color:#ff7a18}
-
-@media(min-width:650px){
-  .projects{grid-template-columns:repeat(4,minmax(0,1fr))}
-}
-</style>
+        /* Mobile Responsive */
+        @media (max-width: 600px) {
+            .hero h2 { font-size: 28px; }
+            .projects-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+            .card { padding: 18px 12px; }
+            .card h3 { font-size: 15px; }
+        }
+    </style>
 </head>
-
 <body>
 
-<header>
-  <div class="logo">DREXOVA</div>
-  <div class="tagline">INNOVATION • TECHNOLOGY • DIGITAL WORLD</div>
-</header>
+    <header>
+        <div class="brand">
+            <img src="logo.png" alt="DREXOVA Logo">
+            <div class="brand-text">
+                <h1>DREXOVA</h1>
+                <p>INNOVATION • TECHNOLOGY • DIGITAL WORLD</p>
+            </div>
+        </div>
+    </header>
 
-<section class="hero">
-  <h1>Welcome to <span>DREXOVA</span></h1>
-  <p>
-    A New Digital World Begins Here.
-    हमारे नए Apps, Smart Tools और Technology
-    Projects जल्द ही आपके लिए उपलब्ध होंगे।
-  </p>
-</section>
+    <section class="hero">
+        <h2>Welcome to <span>DREXOVA</span></h2>
+        <p>A New Digital World Begins Here.<br>हमारे नए Apps, Smart Tools और Technology Projects जल्द ही आपके लिए उपलब्ध होंगे।</p>
+    </section>
 
-<main>
+    <div class="section-title">Our Projects</div>
+    <section class="projects-grid">
+        <div class="card"><h3>AI Smart Study</h3><span class="badge">COMING SOON</span></div>
+        <div class="card"><h3>Kisan AI Doctor</h3><span class="badge">COMING SOON</span></div>
+        <div class="card"><h3>APK Maker</h3><span class="badge">COMING SOON</span></div>
+        <div class="card"><h3>Chat With Me</h3><span class="badge">COMING SOON</span></div>
+        <div class="card"><h3>Smart EMI Calculator</h3><span class="badge">COMING SOON</span></div>
+        <div class="card"><h3>OcuDerma AI</h3><span class="badge">COMING SOON</span></div>
+        <div class="card"><h3>Star Gali</h3><span class="badge">COMING SOON</span></div>
+        <div class="card"><h3>Kiryana Mitra</h3><span class="badge">COMING SOON</span></div>
+    </section>
 
-<section class="section">
-  <h2 class="section-title">Our Projects</h2>
+    <div class="section-title">About DREXOVA</div>
+    <section class="about-card">
+        <p>DREXOVA एक डिजिटल टेक्नोलॉजी ब्रांड है। हमारा उद्देश्य उपयोगी मोबाइल Apps, स्मार्ट टूल्स और आधुनिक डिजिटल सेवाएँ विकसित करना है। हमारे सभी प्रोजेक्ट्स पर लगातार काम किया जा रहा है। जल्द ही नए डिजिटल अनुभव आपके सामने होंगे।</p>
+    </section>
 
-  <div class="projects">
-
-    <div class="project">
-      <div class="symbol">🎓</div>
-      <h3>AI Smart Study</h3>
-      <span class="status">COMING SOON</span>
-    </div>
-
-    <div class="project">
-      <div class="symbol">🌾</div>
-      <h3>Kisan AI Doctor</h3>
-      <span class="status">COMING SOON</span>
-    </div>
-
-    <div class="project">
-      <div class="symbol">📱</div>
-      <h3>APK Maker</h3>
-      <span class="status">COMING SOON</span>
-    </div>
-
-    <div class="project">
-      <div class="symbol">💬</div>
-      <h3>Chat With Me</h3>
-      <span class="status">COMING SOON</span>
-    </div>
-
-    <div class="project">
-      <div class="symbol">💰</div>
-      <h3>Smart EMI Calculator</h3>
-      <span class="status">COMING SOON</span>
-    </div>
-
-    <div class="project">
-      <div class="symbol">👁️</div>
-      <h3>OcuDerma AI</h3>
-      <span class="status">COMING SOON</span>
-    </div>
-
-    <div class="project">
-      <div class="symbol">⭐</div>
-      <h3>Star Gali</h3>
-      <span class="status">COMING SOON</span>
-    </div>
-
-    <div class="project">
-      <div class="symbol">🛒</div>
-      <h3>Kiryana Mitra</h3>
-      <span class="status">COMING SOON</span>
-    </div>
-
-  </div>
-</section>
-
-<section class="section">
-  <h2 class="section-title">About DREXOVA</h2>
-
-  <div class="about">
-    DREXOVA एक डिजिटल टेक्नोलॉजी ब्रांड है।
-    हमारा उद्देश्य उपयोगी मोबाइल Apps,
-    स्मार्ट टूल्स और आधुनिक डिजिटल सेवाएँ विकसित करना है।
-    हमारे सभी प्रोजेक्ट्स पर लगातार काम किया जा रहा है।
-    जल्द ही नए डिजिटल अनुभव आपके सामने होंगे।
-  </div>
-</section>
-
-</main>
-
-<footer>
-  <strong>DREXOVA</strong><br>
-  Building a Smarter Digital Future<br>
-  © <span id="year"></span> DREXOVA. All Rights Reserved.
-</footer>
-
-<script>
-document.getElementById("year").textContent =
-new Date().getFullYear();
-</script>
+    <footer>
+        <p><strong>DREXOVA</strong></p>
+        <p>Building a Smarter Digital Future</p>
+        <p>© 2026 DREXOVA. All Rights Reserved.</p>
+    </footer>
 
 </body>
 </html>
